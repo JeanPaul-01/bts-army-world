@@ -1,0 +1,32 @@
+BTS ARMY World - paquete completo para compartir
+
+CONTENIDO
+- Aplicación React + Vite.
+- Funcionalidad para cargar portadas de los álbumes desde el panel de administración.
+- Respaldo JSON con las fotografías de los 7 integrantes, las 17 portadas de álbumes y la foto grupal, además de los datos del sitio.
+
+REQUISITOS
+- Node.js instalado (se recomienda una versión LTS).
+
+EJECUTAR
+1. Descomprime este ZIP.
+2. Abre la carpeta bts-army-world en Visual Studio Code.
+3. Abre Terminal > Nueva terminal.
+4. Ejecuta: npm install
+5. Ejecuta: npm run dev
+6. Abre la dirección local que muestre Vite (normalmente http://localhost:5173).
+
+RESTAURAR FOTOGRAFÍAS Y DATOS
+1. Con la aplicación ejecutándose, abre http://localhost:5173/#/admin
+2. Inicia sesión con usuario: admin / contraseña: army2026 (credenciales de demostración).
+3. Entra en Ajustes.
+4. En "Respaldo y traslado del sitio", pulsa "Importar respaldo JSON".
+5. Selecciona el archivo bts-army-world-respaldo.json incluido en esta carpeta.
+6. Confirma la importación. La página se actualizará con los integrantes, las portadas y los datos respaldados.
+
+IMPORTANTE
+- La importación reemplaza los datos locales existentes de esa instalación en el navegador.
+- Cada integrante del grupo debe importar el JSON en su propio navegador; los datos no se sincronizan automáticamente entre computadoras.
+- La contraseña de administración no se incluye en el respaldo. En una instalación nueva se usa la credencial demo indicada arriba.
+- El respaldo incluye datos del muro, novedades y actividad además de imágenes. Revísalo antes de compartirlo fuera del grupo.
+- Conserva una copia de este ZIP y del JSON original como respaldo.

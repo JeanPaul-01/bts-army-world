@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-800 dark:bg-ink dark:text-slate-200 font-sans antialiased transition-colors duration-300; }
+:focus-visible { outline: 2px solid #b69cff; outline-offset: 3px; }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5; }
+  .glass { @apply rounded-2xl border border-army-500/20 bg-white/70 backdrop-blur dark:bg-white/5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition hover:-translate-y-0.5 active:translate-y-0; }
+  .btn-primary { @apply btn bg-gradient-to-r from-army-500 to-pink-army text-white shadow-lg shadow-army-500/30 hover:shadow-army-500/50; }
+  .btn-ghost { @apply btn border border-army-500/40 text-army-600 hover:bg-army-500/10 dark:text-army-300; }
+  .gradient-text { @apply bg-gradient-to-r from-army-300 via-army-500 to-pink-army bg-clip-text text-transparent; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: all .7s ease; }
+  .reveal.show { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }

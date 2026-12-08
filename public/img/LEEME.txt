@@ -1,0 +1,5 @@
+Coloca aquí las fotos (formato .jpg) con estos nombres exactos:
+rm.jpg  jin.jpg  suga.jpg  jhope.jpg  jimin.jpg  v.jpg  jungkook.jpg  grupo.jpg
+Si una imagen no existe, el sitio muestra un degradado con la inicial.
+También puedes subirlas desde el panel admin (Miembros y Ajustes) sin tocar archivos.
+Usa fotos oficiales de prensa o con licencia y cita la fuente en tu informe.
